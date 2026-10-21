@@ -6,11 +6,10 @@ work when [single-finger drag down from top of the screen][2]. [katastrophal] ha
 [an implementation][3] at reddit and [osoplex] also provided [another implementation][4]
 at reddit too. Unfortunately none of these implementations were published to [extensions.gnome.org].
 
-This repo is created for the purpose to publish the extension using [katastrophal's implementation][3].
+This repo is created for the purpose to publish the extension using [katastrophal's implementation][3]. Community contributions for compatibility fixes and improvements are welcome.
 
 ## Disclaimer
-Compatibility is provided on a best-effort basis.
-Community contributions for compatibility fixes and improvements are welcome.
+Compatibility is best-effort and the extension may or may not work with your GNOME Shell version, distribution, or hardware. I no longer have the hardware or time to test it, so compatibility claims may be based on user reports that I cannot independently verify. Use this extension at your own risk.
 
 ## Development resources
 - [Requirements and tips for getting your GNOME Shell Extension approved]
