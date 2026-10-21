@@ -8,6 +8,8 @@ at reddit too. Unfortunately none of these implementations were published to [ex
 
 This repo is created for the purpose to publish the extension using [katastrophal's implementation][3]. Community contributions for compatibility fixes and improvements are welcome.
 
+The extension is available on GNOME Extensions as [Disable Gestures 2021](https://extensions.gnome.org/extension/4049/disable-gestures-2021/).
+
 ## Disclaimer
 Compatibility is best-effort and the extension may or may not work with your GNOME Shell version, distribution, or hardware. I no longer have the hardware or time to test it, so compatibility claims may be based on user reports that I cannot independently verify. Use this extension at your own risk.
 
